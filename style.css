@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: Arial, sans-serif;
+}
+:root{
+    /*cores */
+    --cor-primaria: #1C3754;
+    --cor-secundaria: #69C7E0;
+    --cor-neutra: #C8CEE5;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.logo img{
+    height: 42px;
+}
+.logo h1{
+    color: var(--cor-primaria);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+header nav ul{
+    display: flex;
+    gap: 15px;
+}
+
+header a{
+    font-size: 22px;
+    font-weight: bolder;
+    color: var(--cor-primaria);
+    transition: 0.3s;
+}
+
+header a:hover{
+    color: var(--cor-secundaria);
+    font-size: 24px;
+
+}
+
+main{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+article img{
+    height: 650px;
+}
+
+
+section{
+    width: 550px;
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+section h2{
+    font-size: 3rem;
+    color: var(--cor-primaria);
+}
+
+section p{
+    margin: 10px 0px;
+    margin-bottom: 10px;
+    color: var(--cor-neutra);
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+section form{
+    display: flex;
+    flex-direction: column;
+}
+
+section form label{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 18px;
+    color: var(--cor-primaria);
+}
+
+section form input{
+    padding: 15px;
+    border-radius: 10px;
+    border: solid 2px var(--cor-primaria);
+    outline: none;
+    font-size: 16px;
+    color: var(--cor-primaria);
+}
+
+input::placeholder{
+    color: var(--cor-neutra);
+    font-size: 16px;
+}
+section form button{
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--cor-primaria);
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+form button:hover{
+    background-color: var(--cor-neutra);
+    color: var(--cor-primaria);
+}
+
+@media (max-width: 1280px) {
+  article img{
+    height: 550px;
+  }
+
+  section {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  main {
+    padding: 1rem;
+  }
+}
+@media (max-width: 1050px){
+    article img{
+    height: 450px;
+  }
+
+  section h2{
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 880px){
+    article{
+    display: none;
+  }
+
+   
+}
